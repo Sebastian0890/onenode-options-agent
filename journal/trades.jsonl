@@ -370,3 +370,5 @@
 {"ts": "2026-11-20T20:54:15.198141+00:00", "run_id": "3918d8fbf1bf", "event": "run_started", "dry_run": true, "underlyings": ["SPY", "QQQ", "IWM"]}
 {"ts": "2026-11-20T20:54:15.714792+00:00", "run_id": "3918d8fbf1bf", "event": "account_state", "equity": 100000.0, "day_pnl_pct": 0.0, "open_structures": 0, "committed_risk": 0.0, "minutes_to_close": 6}
 {"ts": "2026-11-20T20:54:15.715005+00:00", "run_id": "3918d8fbf1bf", "event": "no_new_positions", "reason": "6min to close"}
+{"ts": "2026-11-24T00:33:57.501822+00:00", "run_id": "dc5787fce855", "event": "run_started", "dry_run": true, "underlyings": ["SPY", "QQQ", "IWM"]}
+{"ts": "2026-11-24T00:33:58.271325+00:00", "run_id": "dc5787fce855", "event": "market_closed"}
