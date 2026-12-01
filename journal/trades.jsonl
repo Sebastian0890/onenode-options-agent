@@ -380,3 +380,5 @@
 {"ts": "2026-11-26T22:06:07.703338+00:00", "run_id": "5cd3e0f568b3", "event": "market_closed"}
 {"ts": "2026-11-27T21:47:51.812581+00:00", "run_id": "348a8c908bd4", "event": "run_started", "dry_run": true, "underlyings": ["SPY", "QQQ", "IWM"]}
 {"ts": "2026-11-27T21:47:51.871856+00:00", "run_id": "348a8c908bd4", "event": "market_closed"}
+{"ts": "2026-12-01T03:30:37.517544+00:00", "run_id": "d6539f4f4277", "event": "run_started", "dry_run": true, "underlyings": ["SPY", "QQQ", "IWM"]}
+{"ts": "2026-12-01T03:30:37.774032+00:00", "run_id": "d6539f4f4277", "event": "market_closed"}
