@@ -5,7 +5,7 @@ Paper trading only - no real capital at any point.
 
 | | |
 |---|---|
-| Runs | 129 |
+| Runs | 137 |
 | Orders placed | 0 |
 | Blocked by the hard gate | 0 |
 | Vetoed by the risk officer | 0 |
