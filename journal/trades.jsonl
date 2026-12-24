@@ -434,3 +434,5 @@
 {"ts": "2026-12-23T19:26:40.241951+00:00", "run_id": "9fc5e2b29848", "event": "candidates_found", "contracts": 0, "reason": "0 condors"}
 {"ts": "2026-12-23T23:48:23.071784+00:00", "run_id": "6f926c7c32aa", "event": "run_started", "dry_run": true, "underlyings": ["SPY", "QQQ", "IWM"]}
 {"ts": "2026-12-23T23:48:23.326765+00:00", "run_id": "6f926c7c32aa", "event": "market_closed"}
+{"ts": "2026-12-24T19:22:38.380967+00:00", "run_id": "fb043780807c", "event": "run_started", "dry_run": true, "underlyings": ["SPY", "QQQ", "IWM"]}
+{"ts": "2026-12-24T19:22:38.478511+00:00", "run_id": "fb043780807c", "event": "market_closed"}
