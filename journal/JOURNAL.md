@@ -5,12 +5,15 @@ Paper trading only - no real capital at any point.
 
 | | |
 |---|---|
-| Runs | 155 |
+| Runs | 162 |
 | Orders placed | 0 |
 | Blocked by the hard gate | 0 |
 | Vetoed by the risk officer | 0 |
 
 ## Recent activity
+
+**2026-12-29 20:36:51Z — `no_new_positions`**
+- reason: 23min to close
 
 **2026-11-20 20:54:15Z — `no_new_positions`**
 - reason: 6min to close
