@@ -455,3 +455,7 @@
 {"ts": "2026-12-30T20:01:14.085011+00:00", "run_id": "41c4ae479659", "event": "candidates_found", "contracts": 0, "reason": "0 condors"}
 {"ts": "2026-12-31T01:01:27.657549+00:00", "run_id": "4e0dc65f4dc6", "event": "run_started", "dry_run": true, "underlyings": ["SPY", "QQQ", "IWM"]}
 {"ts": "2026-12-31T01:01:28.034134+00:00", "run_id": "4e0dc65f4dc6", "event": "market_closed"}
+{"ts": "2026-12-31T20:23:29.392336+00:00", "run_id": "ceefaa5c482b", "event": "run_started", "dry_run": true, "underlyings": ["SPY", "QQQ", "IWM"]}
+{"ts": "2026-12-31T20:23:29.548815+00:00", "run_id": "ceefaa5c482b", "event": "account_state", "equity": 100000.0, "day_pnl_pct": 0.0, "open_structures": 0, "committed_risk": 0.0, "minutes_to_close": 37}
+{"ts": "2026-12-31T20:23:30.404010+00:00", "run_id": "ceefaa5c482b", "event": "regime", "reason": "SPY: neutral regime (-2.1% over 20 sessions) | after 5 sessions historically: bull 6% / neutral 88% / bear 6% (222 transitions from this state in 269 sessions) | QQQ: neutral regime (-0.5% over 20 sessions) | after 5 sessions historically: bull 14% / neutral 76% / bear 10% (184 transitions from this state in 269 sessions) | IWM: bear regime (-6.1% over 20 sessions) | after 5 sessions historically: bull 8% / neutral 73% / bear 19% (28 transitions from this state in 269 sessions)"}
+{"ts": "2026-12-31T20:23:30.404120+00:00", "run_id": "ceefaa5c482b", "event": "candidates_found", "contracts": 0, "reason": "0 condors"}
