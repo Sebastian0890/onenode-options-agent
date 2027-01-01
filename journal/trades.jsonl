@@ -459,3 +459,5 @@
 {"ts": "2026-12-31T20:23:29.548815+00:00", "run_id": "ceefaa5c482b", "event": "account_state", "equity": 100000.0, "day_pnl_pct": 0.0, "open_structures": 0, "committed_risk": 0.0, "minutes_to_close": 37}
 {"ts": "2026-12-31T20:23:30.404010+00:00", "run_id": "ceefaa5c482b", "event": "regime", "reason": "SPY: neutral regime (-2.1% over 20 sessions) | after 5 sessions historically: bull 6% / neutral 88% / bear 6% (222 transitions from this state in 269 sessions) | QQQ: neutral regime (-0.5% over 20 sessions) | after 5 sessions historically: bull 14% / neutral 76% / bear 10% (184 transitions from this state in 269 sessions) | IWM: bear regime (-6.1% over 20 sessions) | after 5 sessions historically: bull 8% / neutral 73% / bear 19% (28 transitions from this state in 269 sessions)"}
 {"ts": "2026-12-31T20:23:30.404120+00:00", "run_id": "ceefaa5c482b", "event": "candidates_found", "contracts": 0, "reason": "0 condors"}
+{"ts": "2027-01-01T01:30:03.181303+00:00", "run_id": "dd478b1d2521", "event": "run_started", "dry_run": true, "underlyings": ["SPY", "QQQ", "IWM"]}
+{"ts": "2027-01-01T01:30:03.261499+00:00", "run_id": "dd478b1d2521", "event": "market_closed"}
